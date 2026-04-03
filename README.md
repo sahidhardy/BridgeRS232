@@ -1,1 +1,1 @@
-# BridgeRS232
+# BridgeRS232 display AD4329 to POS80 printer 
